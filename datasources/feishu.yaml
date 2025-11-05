@@ -1,0 +1,32 @@
+identity:
+  name: feishu_datasource
+  author: xiaozetao
+  label:
+    en_US: feishu
+    zh_Hans: feishu
+    pt_BR: feishu
+    ja_JP: feishu
+description:
+  en_US: Search for pages and databases in your feishu workspace
+  zh_Hans: 在您的 feishu 工作区中搜索页面和数据库
+  pt_BR: Pesquise páginas e bancos de dados em seu workspace do feishu
+  ja_JP: feishu ワークスペース内のページとデータベースを検索します
+  zh_Hant: 在您的 feishu 工作區中搜尋頁面和資料庫
+
+parameters:
+
+output_schema:
+    type: object
+    properties:
+      workspace_id:
+        type: string
+        description: workspace id
+      page_id:
+        type: string
+        description: page id
+      content:
+        type: string
+        description: page content
+extra:
+  python:
+    source: datasources/feishu.py

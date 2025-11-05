@@ -1,0 +1,36 @@
+version: 0.0.1
+type: plugin
+author: xiaozetao
+name: feishu
+label:
+  en_US: feishu
+  ja_JP: feishu
+  zh_Hans: feishu
+  pt_BR: feishu
+description:
+  en_US: 飞书数据源插件
+  ja_JP: 飞书数据源插件
+  zh_Hans: 飞书数据源插件
+  pt_BR: 飞书数据源插件
+icon: icon.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  datasources:
+    - provider/feishu.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.9.0
+created_at: 2025-05-13T14:54:47.062188+08:00
+privacy: PRIVACY.md
+verified: false
+tags:
+  - rag

@@ -1,0 +1,49 @@
+identity:
+  author: langgenius
+  name: feishu_datasource
+  label:
+    en_US: feishu
+    zh_Hans: feishu
+    pt_BR: feishu
+    ja_JP: feishu
+  description:
+    en_US: feishu Datasource
+    zh_Hans: feishu Datasource
+    pt_BR: feishu Datasource
+    ja_JP: feishu Datasource
+  icon: icon.svg
+provider_type: online_document
+credentials_schema:
+  - name: "app_id" # <--- 'name' 是列表项字典的键
+    label:
+      en_US: "Feishu App ID"
+      zh_Hans: "飞书 App ID"
+    type: "secret-input"
+    required: true
+  - name: app_secret
+    type: secret-input
+    required: true
+    label:
+      en_US: app_secret
+      zh_Hans: app_secret
+      pt_BR: app_secret
+      ja_JP: app_secret
+      zh_Hant: app_secret
+    placeholder:
+      en_US: Enter your feishu Integration Token
+      zh_Hans: 输入您的 feishu 接口令牌
+      pt_BR: Digite seu Token de Integração do feishu
+      ja_JP: feishu統合トークンを入力してください
+      zh_Hant: 輸入您的 feishu 整合權杖
+    help:
+      en_US: Get your integration token from the feishu Integrations page
+      zh_Hans: 从 feishu 集成页面获取您的接口令牌
+      pt_BR: Obtenha seu token de integração na página de Integrações do feishu
+      ja_JP: feishu統合ページから統合トークンを取得してください
+      zh_Hant: 從 feishu 整合頁面獲取您的整合權杖
+    url: https://www.feishu.so/profile/integrations
+datasources:
+  - datasources/feishu.yaml
+extra:
+  python:
+    source: provider/feishu.py
